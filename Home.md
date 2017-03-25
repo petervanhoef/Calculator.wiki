@@ -1,3 +1,6 @@
 Welcome to the Calculator wiki!
 
-Task 3: adding the buttons while assuring the layout stays fine is very simple. Just go to the tree view, select a button and use copy (command c) and paste (command v).
+# Task 3
+Adding the buttons while assuring the layout stays fine is very simple. Just go to the tree view, select a button and use copy (command c) and paste (command v).
+# Task 8
+Different options are possible. You can have a function in CalculatorBrain that resets all internal variables. Other option is just to initiate a new model.
